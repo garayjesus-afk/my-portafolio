@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Professional responsive landing page built with HTML, CSS, and JavaScript." />
+  <title>Nova — Responsive Landing</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Nova home">
+        <span class="brand__mark" aria-hidden="true">N</span>
+        <span class="brand__name">Nova</span>
+      </a>
+
+      <button class="nav__toggle" id="navToggle" aria-controls="navMenu" aria-expanded="false">
+        <span class="sr-only">Open menu</span>
+        <span aria-hidden="true">Menu</span>
+      </button>
+
+      <ul class="nav__menu" id="navMenu">
+        <li><a class="nav__link" href="#features">Features</a></li>
+        <li><a class="nav__link" href="#how">How it works</a></li>
+        <li><a class="nav__link" href="#pricing">Pricing</a></li>
+        <li><a class="btn btn--sm" href="#cta">Get Started</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="kicker reveal">Launch faster. Look professional.</p>
+
+          <h1 class="hero__title reveal">
+            A premium landing page built for
+            <span class="accent">conversion and clarity.</span>
+          </h1>
+
+          <p class="hero__subtitle reveal">
+            Nova is a responsive, accessible landing template built with clean HTML, modern CSS, and lightweight JavaScript.
+            Perfect for showcasing products, services, or your next idea.
+          </p>
+
+          <div class="hero__cta reveal">
+            <a class="btn" href="#cta">Start free</a>
+            <a class="btn btn--ghost" href="#features">See features</a>
+          </div>
+
+          <div class="hero__trust reveal" aria-label="Trust indicators">
+            <div class="trust">
+              <p class="trust__big">Fast</p>
+              <p class="trust__small">Performance-first</p>
+            </div>
+            <div class="trust">
+              <p class="trust__big">Clean</p>
+              <p class="trust__small">Readable code</p>
+            </div>
+            <div class="trust">
+              <p class="trust__big">Modern</p>
+              <p class="trust__small">Professional UI</p>
+            </div>
+          </div>
+        </div>
+
+        <aside class="panel reveal" aria-label="Product preview">
+          <div class="panel__top">
+            <p class="panel__badge">Product Preview</p>
+            <p class="panel__title">Weekly insights</p>
+            <p class="panel__desc">A clean dashboard card layout with polished micro-interactions.</p>
+          </div>
+
+          <div class="mini">
+            <div class="mini__row">
+              <span class="mini__label">Visitors</span>
+              <span class="mini__value">12,480</span>
+            </div>
+            <div class="mini__bar" aria-hidden="true"><span class="mini__fill" style="width: 78%"></span></div>
+
+            <div class="mini__row">
+              <span class="mini__label">Signups</span>
+              <span class="mini__value">1,264</span>
+            </div>
+            <div class="mini__bar" aria-hidden="true"><span class="mini__fill" style="width: 52%"></span></div>
+
+            <div class="mini__row">
+              <span class="mini__label">Conversion</span>
+              <span class="mini__value">10.1%</span>
+            </div>
+            <div class="mini__bar" aria-hidden="true"><span class="mini__fill" style="width: 61%"></span></div>
+          </div>
+
+          <div class="divider" role="separator" aria-hidden="true"></div>
+
+          <p class="muted small">
+            Built with: semantic HTML, responsive CSS, and smooth JS animations (scroll reveal + interactions).
+          </p>
+        </aside>
+      </div>
+
+      <div class="hero__glow" aria-hidden="true"></div>
+    </section>
+
+    <!-- Features -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section__head reveal">
+          <div>
+            <h2 class="section__title">Features</h2>
+            <p class="muted">Everything you need for a clean, professional first impression.</p>
+          </div>
+        </div>
+
+        <div class="grid">
+          <article class="card reveal">
+            <h3 class="card__title">Responsive by default</h3>
+            <p class="muted">Mobile-first layout that scales beautifully to tablets and desktops.</p>
+          </article>
+
+          <article class="card reveal">
+            <h3 class="card__title">Accessible UI</h3>
+            <p class="muted">Keyboard-friendly navigation, focus states, and reduced-motion support.</p>
+          </article>
+
+          <article class="card reveal">
+            <h3 class="card__title">Professional motion</h3>
+            <p class="muted">Subtle reveal animations and micro-interactions—smooth, not flashy.</p>
+          </article>
+
+          <article class="card reveal">
+            <h3 class="card__title">Clean structure</h3>
+            <p class="muted">Semantic HTML + organized CSS to keep maintenance simple.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How -->
+    <section class="section" id="how">
+      <div class="container">
+        <div class="section__head reveal">
+          <div>
+            <h2 class="section__title">How it works</h2>
+            <p class="muted">A simple flow that turns visitors into customers.</p>
+          </div>
+        </div>
+
+        <ol class="steps">
+          <li class="step card reveal">
+            <p class="step__num">01</p>
+            <h3 class="card__title">Explain the value</h3>
+            <p class="muted">Clear message, strong hierarchy, no clutter.</p>
+          </li>
+          <li class="step card reveal">
+            <p class="step__num">02</p>
+            <h3 class="card__title">Build trust</h3>
+            <p class="muted">Show benefits, proof points, and consistent design.</p>
+          </li>
+          <li class="step card reveal">
+            <p class="step__num">03</p>
+            <h3 class="card__title">Convert with CTA</h3>
+            <p class="muted">Simple offer and a strong call-to-action.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section__head reveal">
+          <div>
+            <h2 class="section__title">Pricing</h2>
+            <p class="muted">Simple plans. No hidden surprises.</p>
+          </div>
+        </div>
+
+        <div class="grid">
+          <article class="card reveal">
+            <h3 class="card__title">Starter</h3>
+            <p class="price">$0 <span class="muted small">/ month</span></p>
+            <ul class="list">
+              <li>Landing page sections</li>
+              <li>Responsive layout</li>
+              <li>Basic animations</li>
+            </ul>
+            <a class="btn btn--ghost btn--sm" href="#cta">Choose Starter</a>
+          </article>
+
+          <article class="card card--highlight reveal" aria-label="Most popular plan">
+            <p class="pill">Most popular</p>
+            <h3 class="card__title">Pro</h3>
+            <p class="price">$19 <span class="muted small">/ month</span></p>
+            <ul class="list">
+              <li>Polished UI system</li>
+              <li>Scroll reveal animations</li>
+              <li>Conversion-focused CTA</li>
+            </ul>
+            <a class="btn btn--sm" href="#cta">Choose Pro</a>
+          </article>
+
+          <article class="card reveal">
+            <h3 class="card__title">Team</h3>
+            <p class="price">$49 <span class="muted small">/ month</span></p>
+            <ul class="list">
+              <li>All Pro features</li>
+              <li>Team onboarding</li>
+              <li>Priority updates</li>
+            </ul>
+            <a class="btn btn--ghost btn--sm" href="#cta">Choose Team</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section" id="cta">
+      <div class="container">
+        <div class="cta card reveal">
+          <div>
+            <h2 class="section__title">Ready to launch?</h2>
+            <p class="muted">Start with the template, customize in minutes, and ship faster.</p>
+          </div>
+
+          <form class="cta__form" id="ctaForm" novalidate>
+            <label class="sr-only" for="ctaEmail">Email</label>
+            <input id="ctaEmail" name="email" type="email" placeholder="Enter your email" autocomplete="email" required />
+            <button class="btn" type="submit">Get Started</button>
+          </form>
+
+          <p class="muted small" id="ctaMsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer__grid">
+        <p class="muted">© <span id="year"></span> Nova. Built with HTML, CSS & JS.</p>
+        <a class="nav__link" href="#top">Back to top</a>
+      </div>
+    </footer>
+
+    <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

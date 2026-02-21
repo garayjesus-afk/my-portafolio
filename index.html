@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Portfolio of Jesus Iram Garay Barba — Frontend Developer." />
+  <title>Jesus Iram Garay | Frontend Developer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Homepage">
+        <span class="brand__mark" aria-hidden="true">JG</span>
+        <span class="brand__name">Jesus Iram</span>
+      </a>
+
+      <button class="nav__toggle" id="navToggle" aria-controls="navMenu" aria-expanded="false">
+        <span class="sr-only">Open menu</span>
+        <span aria-hidden="true">Menu</span>
+      </button>
+
+      <ul class="nav__menu" id="navMenu">
+        <li><a class="nav__link" href="#projects">Projects</a></li>
+        <li><a class="nav__link" href="#about">About</a></li>
+        <li><a class="nav__link" href="#certs">Certificates</a></li>
+        <li><a class="btn btn--sm" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="kicker reveal">Frontend Developer</p>
+
+          <h1 class="hero__title reveal">
+            I build modern, responsive web interfaces
+            <span class="accent">with clean UI and solid fundamentals.</span>
+          </h1>
+
+          <p class="hero__subtitle reveal">
+            I’m <strong>Jesus Iram Garay Barba</strong>, based in <strong>League City, TX</strong>.
+            I work with <strong>HTML</strong>, <strong>CSS</strong>, and <strong>JavaScript</strong> to create
+            accessible, mobile-first experiences.
+          </p>
+
+          <div class="hero__cta reveal">
+            <a class="btn" href="#projects">View Projects</a>
+            <a class="btn btn--ghost" href="#contact">Get in Touch</a>
+          </div>
+
+          <div class="hero__stats reveal" aria-label="Highlights">
+            <div class="stat">
+              <p class="stat__num">HTML</p>
+              <p class="stat__label">Semantic, structured</p>
+            </div>
+            <div class="stat">
+              <p class="stat__num">CSS</p>
+              <p class="stat__label">Responsive layouts</p>
+            </div>
+            <div class="stat">
+              <p class="stat__num">JS</p>
+              <p class="stat__label">DOM + logic</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right card -->
+        <aside class="panel reveal" aria-label="Profile card">
+          <div class="panel__top">
+            <div class="avatar" aria-hidden="true">JI</div>
+            <div>
+              <p class="panel__name">Jesus Iram Garay</p>
+              <p class="panel__role">Frontend Developer</p>
+              <p class="panel__meta">Open to: Remote / On-site</p>
+            </div>
+          </div>
+
+          <div class="panel__links" aria-label="Links">
+            <a class="chip-link" id="linkedinLink" href="#" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="chip-link" id="githubLink" href="#" target="_blank" rel="noopener">GitHub</a>
+            <a class="chip-link" id="resumeLink" href="#" target="_blank" rel="noopener">Resume</a>
+          </div>
+
+          <div class="divider" role="separator" aria-hidden="true"></div>
+
+          <p class="muted">
+            Replace your URLs inside <code>script.js</code> (LINKS object). Add projects there too.
+          </p>
+        </aside>
+      </div>
+
+      <div class="hero__glow" aria-hidden="true"></div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section__head reveal">
+          <div>
+            <h2 class="section__title">Projects</h2>
+            <p class="muted">Clean, focused projects — easy to scan for recruiters.</p>
+          </div>
+          <a class="btn btn--ghost btn--sm" href="#contact">Hire / Contact</a>
+        </div>
+
+        <div class="grid" id="projectsGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section__head reveal">
+          <div>
+            <h2 class="section__title">About</h2>
+            <p class="muted">Short, professional, and keyword-friendly.</p>
+          </div>
+        </div>
+
+        <div class="about-grid">
+          <article class="card reveal">
+            <h3 class="card__title">What I do</h3>
+            <p class="muted">
+              I build responsive and accessible user interfaces using semantic HTML, modern CSS,
+              and JavaScript. I focus on clean structure, consistent spacing, and maintainable code.
+            </p>
+          </article>
+
+          <article class="card reveal">
+            <h3 class="card__title">Core strengths</h3>
+            <ul class="list">
+              <li>Mobile-first responsive layouts</li>
+              <li>Reusable UI components</li>
+              <li>DOM manipulation and form validation</li>
+              <li>Accessibility-friendly patterns</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <h3 class="card__title">Skills</h3>
+            <div class="chips" aria-label="Skills">
+              <span class="chip">HTML</span>
+              <span class="chip">CSS</span>
+              <span class="chip">JavaScript</span>
+              <span class="chip">Responsive Design</span>
+              <span class="chip">Accessibility</span>
+              <span class="chip">Git</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certificates -->
+    <section class="section" id="certs">
+      <div class="container">
+        <div class="section__head reveal">
+          <div>
+            <h2 class="section__title">Certificates</h2>
+            <p class="muted">Your proof — visible and credible.</p>
+          </div>
+        </div>
+
+        <div class="grid">
+          <article class="card reveal">
+            <h3 class="card__title">Introduction to HTML, CSS & JavaScript</h3>
+            <p class="muted">
+              Foundational training covering semantic HTML, modern CSS, and core JavaScript concepts.
+            </p>
+
+            <div class="actions">
+              <a class="btn btn--sm btn--ghost" id="certMediaLink" href="#" target="_blank" rel="noopener">View Certificate</a>
+              <a class="btn btn--sm" id="certVerifyLink" href="#" target="_blank" rel="noopener">Credential</a>
+            </div>
+
+            <p class="muted small">Tip: put your certificate PDF/image link and credential URL here.</p>
+          </article>
+
+          <article class="card card--soft reveal">
+            <h3 class="card__title">Next goals</h3>
+            <p class="muted">
+              JavaScript DOM + Fetch, Git/GitHub workflow, and one API project with error/loading states.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section__head reveal">
+          <div>
+            <h2 class="section__title">Contact</h2>
+            <p class="muted">Professional form with client-side validation.</p>
+          </div>
+        </div>
+
+        <form class="card form reveal" id="contactForm" novalidate>
+          <div class="form__row">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required minlength="2" />
+            <p class="error" id="errName" aria-live="polite"></p>
+          </div>
+
+          <div class="form__row">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required />
+            <p class="error" id="errEmail" aria-live="polite"></p>
+          </div>
+
+          <div class="form__row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required minlength="10" maxlength="1000"></textarea>
+            <p class="error" id="errMsg" aria-live="polite"></p>
+          </div>
+
+          <div class="actions">
+            <button class="btn" type="submit">Send</button>
+            <button class="btn btn--ghost" type="reset">Reset</button>
+          </div>
+
+          <p class="success" id="successMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer__grid">
+        <p class="muted">© <span id="year"></span> Jesus Iram Garay Barba</p>
+        <a class="nav__link" href="#top">Back to top</a>
+      </div>
+    </footer>
+
+    <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
